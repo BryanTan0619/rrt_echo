@@ -22,6 +22,13 @@ def grounded_names(graph,bundle):
     return build_name_registry(graph)
 
 
+def primitive_source(bundle):
+    """Rebuild primitive facts before composing event hyperedges."""
+    graph = memory(bundle).snapshot()
+    registry, names = grounded_names(graph, bundle)
+    return annotate_graph(graph, names, registry)
+
+
 def build_memory(bundle):
     """Observation bundle (observations.json) -> ECHO memory (hypergraph.json)."""
     g=memory(bundle).materialize()

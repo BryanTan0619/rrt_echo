@@ -4,3 +4,7 @@ __pycache__/
 .cache/
 memory/
 runs/
+.env
+.env.*
+private/
+outputs/

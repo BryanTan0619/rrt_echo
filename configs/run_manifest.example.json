@@ -1,0 +1,27 @@
+{
+  "status": "template-do-not-score-as-a-run",
+  "run_id": null, "table_or_claim": null, "protocol_version": null, "started_utc": null,
+  "repo_commit": "8e95f97be79c4618ea13278bf09b6894b21aaf64",
+  "patch_sha256": null, "container_digest": null, "python": null, "dependencies_lock_sha256": null,
+  "dataset": "BindScope-v1.6",
+  "dataset_sha256": "41d0b004bc5320ecda50629c4ac0d40f3052313d66c060e1c57b1449b6c453e4",
+  "selection_sha256": null, "expected_questions": 3070, "expected_pairs": 1535,
+  "input": {
+    "cache_manifest_sha256": null, "perception_model_revision": null,
+    "sampling_and_resolution": null, "frame_manifest_sha256": null, "asr_revision": null,
+    "audio_policy": null, "identity_policy": null, "unavailable_videos": []
+  },
+  "memory": {"variant": "full", "time_policy": "original", "graph_manifest_sha256": null},
+  "reader": {
+    "endpoint_alias": null, "model_requested": "deepseek-v4-flash", "model_returned": null,
+    "extra_body": {"thinking": {"type": "disabled"}}, "temperature": "omitted", "seed": "omitted",
+    "max_steps": 40, "workers": 1, "tool_chars": 16000, "prompt_sha256": null, "tools_sha256": null,
+    "embedding": "sentence-transformers/all-MiniLM-L6-v2", "onnx_sha256": null,
+    "tokenizer_sha256": null, "python_hash_seed": null, "cache_namespace": null
+  },
+  "command_without_credentials": null, "technical_retry_policy": null,
+  "evaluation": {"reference": "full", "family": [], "scope": "fixed", "missing": "wrong",
+    "bootstrap_unit": "video", "draws": 10000, "seed": 0, "adjustment": "Holm per metric"},
+  "outputs": {"predictions_sha256": null, "coverage_csv": null, "scores_csv": null,
+    "trace_archive_id": null, "failed_ids": null, "tokens_calls_time_cost": null}
+}

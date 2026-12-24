@@ -6,8 +6,9 @@ time, while identities are linked across windows only through accepted identity 
 query time a tool-calling agent searches this memory with explicit scopes (time, entity, keyword,
 window), and every hit comes back with its whole binding unit.
 
-This repository contains the memory construction, the agent, the BindScope benchmark, and cached
-observations for one example video.
+This branch includes the memory builders, agent, BindScope v1.6, one example observation
+bundle, and archived predictions for 12 memory variants. See [the reproduction guide](REPRODUCE.md)
+for offline scoring, coverage, variant names, and the text-only control.
 
 ```
 data/
@@ -41,8 +42,8 @@ python scripts/build_memory.py --observations data/example --out memory
 ```
 
 Each `observations.json` holds the cached perception of one video: VLM observations per window, the
-cross-window identity journal, and ASR utterances. The observations for all 77 videos are
-distributed separately; place each at `<dir>/<video_id>/observations.json` and pass
+cross-window identity journal, and ASR utterances. For other videos, supply observation bundles
+separately. Place each at `<dir>/<video_id>/observations.json` and pass
 `--observations <dir>`.
 
 ## Answer questions
